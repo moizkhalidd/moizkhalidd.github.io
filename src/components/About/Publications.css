@@ -154,18 +154,39 @@
 
 .pub-link {
   margin-top: auto;
-  padding-top: 4px;
-  font-size: 0.9rem;
-  color: #c770f0;
-  text-decoration: underline;
   align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #c770f0;
+  background: rgba(199, 112, 240, 0.1);
+  border: 1px solid rgba(199, 112, 240, 0.45);
+  border-radius: 10px;
+  text-decoration: none;
   position: relative;
   z-index: 10;
   cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.pub-link::after {
+  content: "\2197";
+  font-size: 1rem;
+  line-height: 1;
+  transition: transform 0.15s ease;
 }
 
 .pub-link:hover {
-  color: #e2a6f8;
+  background: #c770f0;
+  border-color: #c770f0;
+  color: #1a0b2e;
+  text-decoration: none;
+}
+.pub-link:hover::after {
+  transform: translate(2px, -2px);
 }
 
 @media (max-width: 900px) {
@@ -185,7 +206,9 @@
 
 @media (prefers-reduced-motion: reduce) {
   .pub-card,
-  .pub-pill {
+  .pub-pill,
+  .pub-link,
+  .pub-link::after {
     transition: none;
   }
 }
