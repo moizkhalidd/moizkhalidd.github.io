@@ -1,0 +1,166 @@
+.exp-wrap {
+  padding: 10px 0 30px;
+  position: relative;
+  z-index: 5;
+}
+
+.exp-sub {
+  text-align: center;
+  color: #9d92b8;
+  font-size: 1rem;
+  margin: 0 0 24px;
+}
+
+.exp-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.exp-pill {
+  background: transparent;
+  color: #c9bfe6;
+  border: 1px solid #3a2c63;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.exp-pill:hover {
+  border-color: #c770f0;
+}
+
+.exp-pill:focus-visible {
+  outline: 2px solid #c770f0;
+  outline-offset: 2px;
+}
+
+.exp-pill-on {
+  background: #c770f0;
+  border-color: #c770f0;
+  color: #1a0b2e;
+  font-weight: 500;
+}
+
+.exp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.exp-card {
+  background: rgba(26, 18, 48, 0.75);
+  border: 1px solid #2e2250;
+  border-radius: 14px;
+  padding: 18px 20px;
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  text-align: left;
+  transition: border-color 0.15s ease;
+}
+
+.exp-card:hover {
+  border-color: #c770f0;
+}
+
+.exp-logo {
+  width: 112px;
+  height: 112px;
+  border-radius: 14px;
+  background: #f3eefb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 8px;
+}
+
+.exp-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.exp-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.exp-role {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #fff;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.exp-when {
+  font-size: 0.8rem;
+  color: #9d92b8;
+}
+
+.exp-org {
+  font-size: 0.95rem;
+  color: #c770f0;
+  margin: 2px 0 10px;
+}
+
+.exp-text p {
+  margin: 0 0 10px;
+  font-size: 0.93rem;
+  color: #c9bfe6;
+  line-height: 1.7;
+}
+
+.exp-text p:last-child {
+  margin-bottom: 0;
+}
+
+.exp-text b {
+  color: #fff;
+  font-weight: 500;
+}
+
+.exp-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.exp-tag {
+  font-size: 0.75rem;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: rgba(199, 112, 240, 0.14);
+  color: #d99cf5;
+}
+
+@media (max-width: 640px) {
+  .exp-card {
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 14px;
+    padding: 14px;
+  }
+  .exp-logo {
+    width: 72px;
+    height: 72px;
+    padding: 5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exp-card,
+  .exp-pill {
+    transition: none;
+  }
+}
