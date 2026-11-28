@@ -37,7 +37,7 @@ const EXPERIENCES = [
       "I’m honored to be **one of only five students** selected for this opportunity, based on achieving the highest grade in my batch in a course taught by the same professor.",
       "As first author, I have had **two IEEE conference papers** accepted for publication in IEEE Xplore: “AZNet: An Efficient Convolutional Neural Network for Alzheimer’s Disease Classification” and “EmoNet: A Lightweight Attention-Based CNN for Speech Emotion Recognition.”",
     ],
-    tags: ["AI", "Machine learning", "Deep learning", "Computer vision"],
+    tags: [],
   },
   {
     group: "industry",
