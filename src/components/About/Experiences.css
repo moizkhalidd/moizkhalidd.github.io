@@ -57,7 +57,7 @@
   border-radius: 14px;
   padding: 18px 20px;
   display: grid;
-  grid-template-columns: 112px minmax(0, 1fr);
+  grid-template-columns: 220px minmax(0, 1fr);
   gap: 20px;
   align-items: start;
   text-align: left;
@@ -69,8 +69,9 @@
 }
 
 .exp-logo {
-  width: 112px;
-  height: 112px;
+  width: 220px;      /* was 112px */
+  height: 220px;     /* was 112px */
+  padding: 0;
   border-radius: 14px;
   background: transparent;
   display: flex;
@@ -147,13 +148,14 @@
 
 @media (max-width: 640px) {
   .exp-card {
-    grid-template-columns: 72px minmax(0, 1fr);
+    grid-template-columns: 120px minmax(0, 1fr);
     gap: 14px;
     padding: 14px;
   }
   .exp-logo {
-    width: 72px;
-    height: 72px;
+    width: 120px;      /* was 72px */
+    height: 120px;     /* was 72px */
+    padding: 0;
     padding: 5px;
   }
 }
