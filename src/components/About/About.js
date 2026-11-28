@@ -18,6 +18,7 @@ import pk from "../../Assets/pk.png";
 import zayed from "../../Assets/zayed.png";
 import Publications from "./Publications";
 import Experiences from "./Experiences";
+import Achievements from "./Achievements";
 
 
 
@@ -58,84 +59,8 @@ import Experiences from "./Experiences";
          <Experiences />
               
 
-         <h1 className="project-heading">
-           <strong className="purple">Academic Achievements</strong>
-         </h1>
-
-         <Row style={{ justifyContent: "center", padding: "10px" }}>
-           <Col
-             md={7}
-             style={{
-               justifyContent: "center",
-               paddingTop: "30px",
-               paddingBottom: "50px",
-             }}
-           >
-             <h1 style={{ fontSize: "2.1em", paddingBottom: "20px" }}>
-              Machine Learning Specialization
-             </h1>
-             <p style={{ textAlign: "justify" }}>
-              Completed a specialization course by Stanford University and DeepLearning.AI, gaining in-depth knowledge of supervised and unsupervised machine learning. The course focused primarily on regression and classification models, covering both theory and practical implementation.
-             </p>  
-           </Col>
-           <Col
-             md={5}
-             style={{ paddingTop: "30px", paddingBottom: "20px" }}
-             className="about-img"
-           >
-             <img src={stan} alt="about" className="img-fluid" />
-           </Col>
-         </Row>
+         <Achievements />
               
-             <Row style={{ justifyContent: "center", padding: "10px" }}>
-           <Col
-             md={7}
-             style={{
-               justifyContent: "center",
-               paddingTop: "30px",
-               paddingBottom: "50px",
-             }}
-           >
-             <h1 style={{ fontSize: "2.1em", paddingBottom: "20px" }}>
-              Engineering Summer Academy at Penn (ESAP) Program
-             </h1>
-             <p style={{ textAlign: "justify" }}>
-              I was selected for the ESAP program by UPenn in the Nanotechnology course and with that I was awarded a 97% scholarship for the whole program.
-             </p>  
-           </Col>
-           <Col
-             md={5}
-             style={{ paddingTop: "40px", paddingBottom: "50px" }}
-             className="about-img"
-           >
-             <img src={penn} alt="about" className="img-fluid" />
-           </Col>
-         </Row>  
-
-           <Row style={{ justifyContent: "center", padding: "10px" }}>
-           <Col
-             md={7}
-             style={{
-               justifyContent: "center",
-               paddingTop: "30px",
-               paddingBottom: "50px",
-             }}
-           >
-             <h1 style={{ fontSize: "2.1em", paddingBottom: "20px" }}>
-              Competitive College Club (CCC) at United States Educational Foundation in Pakistan (USEFP)
-             </h1>
-             <p style={{ textAlign: "justify" }}>
-             Selected from across Pakistan for the highly competitive CCC program by USEFP, designed for high school students in the top 10% of their class with strong extracurricular achievements. During the program, I engaged in volunteering and team-building activities while participating in intensive cohort advising sessions.
-             </p>
-           </Col>
-           <Col
-             md={5}
-             style={{ paddingTop: "40px", paddingBottom: "50px" }}
-             className="about-img"
-           >
-             <img src={usefp} alt="about" className="img-fluid" />
-           </Col>
-         </Row>  
        </Container>
      </Container>
    );
