@@ -18,7 +18,7 @@ function AboutCard() {
             I have maintained a <span className="purple">CGPA of 3.84/4.00</span>, ranking <span className="purple">1st out of 150 students</span>. My academic achievements include <span className="purple">two Gold Medals, two Silver Medals, and one Bronze Medal</span>, along with a place on the <span className="purple">Dean's List in every semester</span>.
             <br />
             <br />
-            My research interests lie in <span className="purple">Artificial Intelligence, Machine Learning, and Computer Vision</span>, particularly in developing efficient and reliable deep learning systems. I have authored and co-authored several conference publications and am actively involved in research spanning AI, cybersecurity, and data science.
+            My research interests lie in <span className="purple">Artificial Intelligence, Machine Learning, and Computer Vision</span>, particularly in developing efficient and reliable deep learning systems. I have authored and co-authored several publications and am actively involved in research spanning AI, cybersecurity and data science.
             <br />
             <br />
             Beyond academics and research, I enjoy:
