@@ -45,7 +45,7 @@ const ACHIEVEMENTS = [
         title: "Bronze Medal - Semester 5",
         date: "Apr 2026",
         tone: "bronze",
-        text: "In my fifth semester, I secured **third highest GPA in my entire batch**, which earned me a prestigious medal. This recognition was awarded based on my academic performance and commitment to excellence.",
+        text: "In my fifth semester, I secured **third-highest GPA in my entire batch**, which earned me a prestigious medal and a cash prize. This recognition was awarded based on my academic performance and commitment to excellence.",
       },
       {
         title: "Gold Medal - Semester 4",
