@@ -12,7 +12,7 @@ function AboutCard() {
             Hi, I'm <span className="purple">Muhammad Moiz Khalid</span> from <span className="purple">Islamabad, Pakistan.</span>
             <br />
             <br />
-            I am currently pursuing a <span className="purple">Bachelor of Science in Data Science</span> at the <span className="purple">National University of Computer and Emerging Sciences (NUCES - FAST)</span>, Islamabad, with an expected graduation in <span className="purple">May 2027</span>.
+            I am currently pursuing a <span className="purple">Bachelor of Science in Data Science</span> at the <span className="purple">National University of Computer and Emerging Sciences (NUCES - FAST)</span>, Islamabad, graduating in <span className="purple">May 2027</span>.
             <br />
             <br />
             I have maintained a <span className="purple">CGPA of 3.84/4.00</span>, ranking <span className="purple">1st out of 150 students</span>. My academic achievements include <span className="purple">two Gold Medals, two Silver Medals, and one Bronze Medal</span>, along with a place on the <span className="purple">Dean's List in every semester</span>.
